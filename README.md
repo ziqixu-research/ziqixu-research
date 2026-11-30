@@ -20,6 +20,7 @@ I'm a Ph.D. candidate in Computer Science at **Washington University in St. Loui
 | [**m3tl-spine-surgery**](https://github.com/ziqixu-research/m3tl-spine-surgery) | IMWUT / UbiComp 2024 | M³TL: multi-modal multi-task learning from smartphone EMA, wearables and clinical data to predict pain, function and quality of recovery after spine surgery. Includes raw-data feature pipelines, EMA × wearable coupling features, multi-task sparse group lasso ([group-lasso](https://group-lasso.readthedocs.io)) and learnable task weights ([multi-task-learning-example](https://github.com/yaringal/multi-task-learning-example)). |
 | [**CURA**](https://github.com/sizhe04/CURA) (hosted by first author Sizhe Wang) | ACL 2026 (Main), **second author** | Clinical Uncertainty Risk Alignment for language-model risk prediction: fine-tunes a clinical LM on MIMIC-IV notes, then calibrates uncertainty with an individual term and a cohort-aware term that aligns predictions with neighbourhood risk in embedding space. |
 | [**sts-select**](https://github.com/bcwarner/sts-select) (hosted by first author Benjamin C. Warner) | Findings of ACL 2025, **second author** | Feature selection for small clinical survey datasets that uses the semantic textual similarity between feature names and the target, from fine-tuned language models. On PyPI: `pip install sts-select`. |
+| [**tVAE**](https://github.com/xuebing1234/tvae) (hosted by first author Bing Xue) | KDD 2023 (ADS), **third author** | Treatment VAE: disentangled latent representations for predicting treatment effects of scarcely available treatments (ECMO for COVID-19), validated on ISARIC and the public IHDP benchmark with standardised splits and metrics. |
 
 #### 📄 Selected publications
 
@@ -33,7 +34,7 @@ I'm a Ph.D. candidate in Computer Science at **Washington University in St. Loui
 - S. Yakdan\*, **Z. Xu**\*, et al., J. K. Greenberg. *Real-Time Symptom and Wearable Monitoring May Improve Prediction of Postoperative Recovery in Lumbar Spine Surgery Beyond Standard Measures.* **Neurosurgery 2026**. [[paper]](https://doi.org/10.1227/neu.0000000000004195)
 - J. K. Greenberg\*, M. Frumkin\*, **Z. Xu**\*, et al., W. Z. Ray. *Preoperative Mobile Health Data Improve Predictions of Recovery From Lumbar Spine Surgery.* **Neurosurgery 2024**. [[paper]](https://doi.org/10.1227/neu.0000000000002911)
 - C. Najjuuko, **Z. Xu**, S. Kizito, C. Lu, F. M. Ssewamala. *Patterns of Maternal and Child Health Services Utilization and Associated Socioeconomic Disparities in Sub-Saharan Africa.* **Nature Communications 2025**. [[paper]](https://doi.org/10.1038/s41467-025-61350-8)
-- B. Xue, A. S. Said, **Z. Xu**, et al., C. Lu. *Assisting Clinical Decisions for Scarcely Available Treatment via Disentangled Latent Representation.* **KDD 2023**. [[paper]](https://doi.org/10.1145/3580305.3599774)
+- B. Xue, A. S. Said, **Z. Xu**, et al., C. Lu. *Assisting Clinical Decisions for Scarcely Available Treatment via Disentangled Latent Representation.* **KDD 2023**. [[paper]](https://doi.org/10.1145/3580305.3599774) [[code]](https://github.com/xuebing1234/tvae)
 
 Full list on my [website](https://ziqixu-research.github.io/publications/) and [Google Scholar](https://scholar.google.com/citations?user=hRiMmwwAAAAJ).
 
