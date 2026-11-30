@@ -14,6 +14,8 @@ I'm a Ph.D. candidate in Computer Science at **Washington University in St. Loui
 
 #### 🧰 Code
 
+> 🔒 My repositories contain **code and synthetic data only**. Study data are protected health information and are never included; each repo generates realistic synthetic data so every example runs end to end.
+
 | Repository | Paper | What it does |
 |---|---|---|
 | [**uncertainty-aware-ppsp**](https://github.com/ziqixu-research/uncertainty-aware-ppsp) | IMWUT / UbiComp 2025 | Evidential multi-view fusion of smartphone EMA and clinical data. Each data source gets its own uncertainty, and sources are weighted per patient with Dempster's rule. Includes a pip-installable package, notebooks and synthetic data. Builds on [Trusted Multi-View Classification](https://openreview.net/forum?id=OOsR8BzCnl5) (Han et al., ICLR 2021; [GitHub](https://github.com/Han-Zongbo/TMC)). |
